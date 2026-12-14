@@ -80,7 +80,7 @@ Each folder is an independent project with its own `requirements.txt` and `.env`
 ## Setup
 
 ```bash
-git clone https://github.com/bvattem/agentic-ai-research-assistant.git
+git clone https://github.com/vabhuvana/agentic-ai-research-assistant.git
 cd agentic-ai-research-assistant
 
 python -m venv .venv
